@@ -9,5 +9,5 @@ The following is the documentation what i did for my [Mailcow](https://mailcow.e
 
 
 
-[^1]: [tuxuser](https://gist.github.com/ruanbekker/c6fa9bc6882e6f324b4319c5e3622460?permalink_comment_id=3607388#gistcomment-3607388)
-[^2]: [Grafana Documentation for Loki Plugin](https://grafana.com/docs/loki/latest/clients/docker-driver/)
+[^1]: [tuxuser](https://gist.github.com/ruanbekker/c6fa9bc6882e6f324b4319c5e3622460?permalink_comment_id=3607388#gistcomment-3607388).
+[^2]: [Grafana Documentation for Loki Plugin](https://grafana.com/docs/loki/latest/clients/docker-driver/).
