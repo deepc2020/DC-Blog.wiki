@@ -5,7 +5,7 @@ This is unfortunatly not always possible. For exampel Mailcow depends on Logs in
 But as Grafana Documentation discribes under [known issues](https://grafana.com/docs/loki/latest/clients/docker-driver/) , there is a way to use Promtail with the JSON Driver. \
 Thanks to [tuxuser](https://gist.github.com/ruanbekker/c6fa9bc6882e6f324b4319c5e3622460?permalink_comment_id=3607388#gistcomment-3607388) you can extend the logs, so that you can work with tags in Loki. [^1]
 
-The following is the documentation what i did for my [Mailcow](https://mailcow.email/)instance to work with my logs.
+The following is the documentation what i did for my [Mailcow](https://mailcow.email/) instance to work with my logs.
 
 # Change Docker Daemon Defaults
 As the default json driver only sends the log context to file, the only accessable label in Loki is the filename, that contains of unreadable docker pathes. To get Docker to extend the log Information with Tags like the Container Name you have to extend the `/etc/docker/daemon.json` with the following content. ([Patchfile](https://github.com/deepc2020/DC-Blog/blob/main/monitoring/docker/PatchDaemon))
